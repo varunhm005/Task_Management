@@ -1,0 +1,21 @@
+
+> task-management-hub-frontend@1.0.0 dev
+> vite
+
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m2179[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m7:33:52 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TaskCard.tsx[22m
+[2m7:34:06 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TaskCard.tsx[22m
+[2m7:34:18 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TaskCard.tsx[22m
+[2m7:35:41 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m7:36:03 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m7:36:12 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m7:41:36 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/KanbanBoard.tsx[22m
+[2m7:42:00 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/KanbanBoard.tsx[22m
+[2m7:42:12 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TaskCard.tsx[22m
+[2m7:42:19 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m

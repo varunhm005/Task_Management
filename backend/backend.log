@@ -1,0 +1,8 @@
+
+> task-management-hub-backend@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 19:18:43 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+[Server] Running on http://localhost:3001
+[INFO] 19:22:25 Restarting: C:\Users\2496591\Downloads\task-management-hub\backend\src\app.ts has been modified
+[Server] Running on http://localhost:3001
